@@ -125,9 +125,17 @@ Created a simple Jenkins pipeline to automate the build and deployment of a Node
 
 ### Screenshots
 
-All Task 2 execution screenshots are available here:
+**1. Jenkins Pipeline Stage View**
+![Jenkins Stage View](task-2-screenshots/01-jenkins-stage-view.png)
 
-[View Task 2 Screenshots](task-2-screenshots/)
+**2. Jenkins Console Output**
+![Jenkins Console Output](task-2-screenshots/02-console-output.png)
+
+**3. Application Running in Browser**
+![Running Application](task-2-screenshots/03-running-application.png)
+
+**4. Jenkinsfile**
+![Jenkinsfile](task-2-screenshots/04-jenkinsfile.png)
 
 ### Jenkins Pipeline
 The pipeline configuration is maintained in the `Jenkinsfile` at the root of this repository.
