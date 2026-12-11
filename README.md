@@ -98,3 +98,37 @@ Docker Hub credentials are securely configured using GitHub Repository Secrets:
 
 Successfully implemented an automated CI/CD pipeline using GitHub Actions and Docker. The Docker image was successfully published to Docker Hub and the application was tested locally using a Docker container.
 
+---
+
+## Task 2: Jenkins CI/CD Pipeline
+
+### Objective
+Created a simple Jenkins pipeline to automate the build and deployment of a Node.js application using Docker.
+
+### Tools Used
+- Jenkins
+- Docker
+- Git & GitHub
+- Ubuntu (WSL)
+
+### Pipeline Stages
+
+1. **Checkout:** Retrieved the application source code from the GitHub repository.
+2. **Build Docker Image:** Built the Docker image using the project's Dockerfile.
+3. **Deploy Application:** Removed the previous container and deployed a new container using the latest image.
+
+### Execution Result
+- Jenkins pipeline executed successfully.
+- Docker image built successfully.
+- Application deployed successfully on port `5000`.
+- Final Build Status: **SUCCESS**
+
+### Screenshots
+
+All Task 2 execution screenshots are available here:
+
+[View Task 2 Screenshots](task-2-screenshots/)
+
+### Jenkins Pipeline
+The pipeline configuration is maintained in the `Jenkinsfile` at the root of this repository.
+
