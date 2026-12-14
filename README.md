@@ -140,3 +140,51 @@ Created a simple Jenkins pipeline to automate the build and deployment of a Node
 ### Jenkins Pipeline
 The pipeline configuration is maintained in the `Jenkinsfile` at the root of this repository.
 
+---
+
+## Task 3: Infrastructure as Code (IaC) with Terraform
+
+### Objective
+Provisioned a local Docker container using Terraform.
+
+### Tools Used
+- Terraform
+- Docker
+- Ubuntu (WSL)
+
+### Implementation
+1. Configured the Docker provider in Terraform.
+2. Created an Nginx Docker image resource.
+3. Created a Docker container using Terraform.
+4. Executed terraform init, validate and plan.
+5. Used terraform apply to provision the container.
+6. Verified the Nginx application at localhost:8080.
+7. Checked Terraform state.
+8. Executed terraform destroy to remove resources.
+
+### Execution Result
+- Terraform initialization successful.
+- Configuration validation successful.
+- Docker image and container created successfully.
+- Nginx application accessed successfully.
+- Terraform destroy completed successfully.
+
+### Project Files
+- main.tf
+- .terraform.lock.hcl
+
+### Screenshots
+
+![Terraform Init](task-3-terraform/screenshots/terraform-init.png)
+
+![Terraform Validate](task-3-terraform/screenshots/terraform-validate.png)
+
+![Terraform Plan](task-3-terraform/screenshots/terraform-plan.png)
+
+![Terraform Apply](task-3-terraform/screenshots/terraform-apply.png)
+
+![Nginx Browser](task-3-terraform/screenshots/nginx-browser.png)
+
+![Terraform State](task-3-terraform/screenshots/terraform-state.png)
+
+![Terraform Destroy](task-3-terraform/screenshots/terraform-destroy.png)
