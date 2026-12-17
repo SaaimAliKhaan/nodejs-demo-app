@@ -1,3 +1,15 @@
+# Dependencies
 node_modules/
+
+# Environment variables
 .env
-npm-debug.log
+.env.*
+
+# Logs
+npm-debug.log*
+*.log
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
