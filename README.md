@@ -188,3 +188,21 @@ Provisioned a local Docker container using Terraform.
 ![Terraform State](task-3-terraform/screenshots/terraform-state.png)
 
 ![Terraform Destroy](task-3-terraform/screenshots/terraform-destroy.png)
+
+## Task 4: Version-Controlled DevOps Project with Git
+
+### Work Completed
+- Created and pushed main, dev, and feature branches.
+- Created and merged a Pull Request from feature into dev.
+- Merged dev into main.
+- Updated .gitignore to exclude dependencies, environment files, logs, and Terraform state.
+- Created and pushed Git tag: v1.0-task4.
+- Followed meaningful commit messages and Markdown documentation.
+
+### Screenshots
+
+![Branches](task-4-git/screenshots/task4-branches.png)
+![Feature into Dev PR](task-4-git/screenshots/task4-feature-into-dev-merged.png)
+![Git History](task-4-git/screenshots/task4-git-history.png)
+![Git Ignore](task-4-git/screenshots/task4-gitignore.png)
+![Git Tag](task-4-git/screenshots/task4-git-tag.png)
